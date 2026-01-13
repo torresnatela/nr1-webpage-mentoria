@@ -1,13 +1,5 @@
 import type { Metadata } from "next";
-import { Baloo_2 } from "next/font/google";
 import "./globals.css";
-
-const baloo2 = Baloo_2({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-  variable: "--font-baloo2",
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   title: "Webinário: Análise de Riscos Psicossociais | Renovi Saúde",
@@ -29,7 +21,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="pt-BR" className={baloo2.variable}>
+    <html lang="pt-BR">
       <body className="antialiased">
         {children}
       </body>
